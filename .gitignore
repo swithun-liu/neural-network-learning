@@ -1,0 +1,19 @@
+# Python Virtual Environments
+.env
+.venv
+venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
+
+# Other
+.DS_Store
+tree.txt
